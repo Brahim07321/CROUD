@@ -1,0 +1,126 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CROUD.css">
+</head>
+<body>
+    <div class="crud">
+  <div class="head">
+    <h2>cruds</h2>
+    <p>PRODUCT MANAGEREMENT SYSTEM</p>
+  </div>
+  <div class="input">
+    <input type="text" placeholder="title" id="title">
+<div class="price">
+    <input onkeyup="getTotal()" type="number" placeholder="price" id="prace">
+    <input onkeyup="getTotal()" type="number" placeholder="taxes" id="taxes">
+    <input onkeyup="getTotal()" type="number" placeholder="ads" id="ads">
+    <input onkeyup="getTotal()" type="number" placeholder="discount" id="discount">
+    <small id="total"></small>
+</div>
+<input type="number" placeholder="count" id="count">
+<input type="text" placeholder="category" id="category">
+<button id="submit">Create</button>
+
+
+
+  </div>
+  <div class="outputs">
+    <div class="searchBlock">
+        <input type="text" placeholder="search" id="search">
+    </div>
+    <div class="btnsearch">
+        <button id="searchTitle">search By Title</button>
+        <button id="searchCategory">search By Category</button>
+
+
+
+  
+  
+  
+  
+  
+ 
+
+
+
+      </div>
+
+   <div id="deleteAll"></div>
+   <table >
+   
+    <tr>
+      <th>id</th>
+      <th>title</th>
+      <th>price</th>
+      <th>taxes</th>
+      <th>ads</th>
+      <th>discount</th>
+      <th>total</th>
+      <th>category</th>
+      <th>ipdate</th>
+      <th>delete</th>
+    </tr>
+    <tbody id="tbody">
+       <!--
+       <tr>
+
+      <td>1</td>
+      <td>samsung</td>
+      <td>200</td>
+      <td>150</td>
+      <td>100</td>
+      <td>522</td>
+      <td>887</td>
+      <td>phone</td>
+      <td><button id="update">update</button></td>
+      <td><button id="delete">delete</button></td>
+
+       </tr>
+       <tr>
+
+        <td>1</td>
+        <td>samsung</td>
+        <td>200</td>
+        <td>150</td>
+        <td>100</td>
+        <td>522</td>
+        <td>887</td>
+        <td>phone</td>
+        <td><button id="update">update</button></td>
+        <td><button id="delete">delete</button></td>
+  
+         </tr>
+         <tr>
+
+          <td>1</td>
+          <td>samsung</td>
+          <td>200</td>
+          <td>150</td>
+          <td>100</td>
+          <td>522</td>
+          <td>887</td>
+          <td>phone</td>
+          <td><button id="update">update</button></td>
+          <td><button id="delete">delete</button></td>
+    
+           </tr>-->
+    </tbody>
+   </table>
+
+
+  </div>
+
+
+
+
+
+
+
+    </div>
+</body>
+<script src="CROUD.JS"></script>
+</html>
